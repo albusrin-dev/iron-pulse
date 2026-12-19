@@ -172,20 +172,6 @@ box-shadow: 0 0 30px rgba(0,255,136,0.15);
 }
 
 /* =========================
-STATS
-========================= */
-.stats-container {
-display: grid;
-gap: 30px;
-text-align: center;
-}
-
-.stat-number {
-color: #00ff88;
-font-size: 2rem;
-}
-
-/* =========================
 FEATURES
 ========================= */
 .features-grid {
@@ -243,66 +229,6 @@ margin: 20px 0;
 }
 
 /* =========================
-TESTIMONIALS
-========================= */
-.testimonials-grid {
-display: grid;
-gap: 30px;
-}
-
-.testimonial-card {
-background: #111;
-padding: 25px;
-border-radius: 10px;
-text-align: center;
-}
-
-.testimonial-img {
-width: 60px;
-height: 60px;
-border-radius: 50%;
-border: 2px solid #00ff88;
-margin-bottom: 15px;
-}
-
-/* =========================
-CTA
-========================= */
-.final-cta {
-background: url('images/gym-cta.jpg') center/cover no-repeat;
-padding: 100px 20px;
-text-align: center;
-}
-
-.cta-overlay {
-background: rgba(0,0,0,0.7);
-padding: 50px;
-border-radius: 10px;
-}
-
-/* =========================
-CONTACT
-========================= */
-.contact-form {
-max-width: 600px;
-margin: auto;
-}
-
-input, textarea {
-width: 100%;
-padding: 14px;
-background: #111;
-border: 1px solid #333;
-color: #fff;
-border-radius: 6px;
-}
-
-input:focus, textarea:focus {
-border-color: #00ff88;
-outline: none;
-}
-
-/* =========================
 FOOTER
 ========================= */
 .footer {
@@ -316,7 +242,6 @@ TABLET
 ========================= */
 @media (min-width: 768px) {
 
-```
 .nav-menu {
     position: static;
     display: flex !important;
@@ -336,10 +261,6 @@ TABLET
     display: none;
 }
 
-.stats-container {
-    grid-template-columns: repeat(2, 1fr);
-}
-
 .features-grid {
     grid-template-columns: repeat(2, 1fr);
 }
@@ -348,11 +269,6 @@ TABLET
     grid-template-columns: repeat(2, 1fr);
 }
 
-.testimonials-grid {
-    grid-template-columns: repeat(2, 1fr);
-}
-```
-
 }
 
 /* =========================
@@ -360,7 +276,6 @@ DESKTOP
 ========================= */
 @media (min-width: 1024px) {
 
-```
 .hero-container {
     flex-direction: row;
     text-align: left;
@@ -375,10 +290,6 @@ DESKTOP
     font-size: 3.5rem;
 }
 
-.stats-container {
-    grid-template-columns: repeat(4, 1fr);
-}
-
 .features-grid {
     grid-template-columns: repeat(4, 1fr);
 }
@@ -387,9 +298,31 @@ DESKTOP
     grid-template-columns: repeat(3, 1fr);
 }
 
-.testimonials-grid {
-    grid-template-columns: repeat(3, 1fr);
 }
-```
 
+/* Keep the study usable on narrow screens and with keyboard navigation. */
+html { scroll-padding-top: 6rem; }
+.hero { padding: clamp(2.5rem, 6vw, 5.5rem) 0; }
+.hero-content, .hero-image, .pricing-card { min-width: 0; }
+.hero-title { line-height: 1.04; letter-spacing: -.04em; font-size: clamp(2.25rem, 5vw, 4.4rem); }
+.hero-buttons { margin-top: 1.8rem; }
+.demo-tag { color: #00ff88; letter-spacing: .14em; font-weight: bold; font-size: .75rem; text-transform: uppercase; margin-bottom: 1.3rem; }
+.work-link { color: #bafed8; font-size: .93rem; text-underline-offset: .25em; }
+.nav-toggle { font: inherit; color: white; border: 1px solid #525252; background: transparent; padding: 8px 12px; min-height: 44px; border-radius: 8px; }
+.section-header { margin-bottom: 2.5rem; }
+.plan-features { list-style: none; line-height: 2; }
+:focus-visible { outline: 3px solid white; outline-offset: 4px; }
+@media (min-width: 1024px) {
+  .hero-buttons { justify-content: start; }
+}
+@media (max-width: 580px) {
+  section { padding: 2.75rem 0; }
+  .logo { font-size: 1.2rem; }
+  .work-link { font-size: .82rem; }
+  .hero-buttons .btn { flex: 1; white-space: nowrap; padding: 12px; }
+  .pricing-card.featured { transform: none; }
+  .nav-menu { top: calc(100% + 1.25rem); }
+}
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
 }

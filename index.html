@@ -3,9 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Iron Pulse</title>
+    <title>Iron Pulse · Archived gym design</title>
+    <meta name="robots" content="noindex,follow">
     <link rel="stylesheet" href="styles.css">
-    <script src="js.js"></script>
+    <script defer src="js.js"></script>
 </head>
 <body>
 
@@ -13,35 +14,33 @@
     <header class="navbar">
         <div class="container navbar-container">
             <div class="logo">IronPulse</div>
-            <nav class="nav-menu">
+            <nav id="menu" aria-label="Main" class="nav-menu">
                 <ul class="nav-list">
                     <li><a href="#home" class="nav-link">Home</a></li>
                     <li><a href="#features" class="nav-link">Features</a></li>
                     <li><a href="#pricing" class="nav-link">Pricing</a></li>
-                    <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
-                    <li><a href="#contact" class="nav-link">Contact</a></li>
                 </ul>
             </nav>
-            <div class="nav-cta">
-                <a href="#pricing" class="btn btn-primary">Join Now</a>
-            </div>
+            <a class="work-link" href="https://albusrin-portfolio-site.vercel.app/websites/">Web portfolio ↗</a>
+            <button class="nav-toggle" type="button" aria-controls="menu" aria-expanded="false">Menu</button>
         </div>
     </header>
 
+    <main>
     <section id="home" class="hero">
     <div class="container hero-container">
 
         <div class="hero-content">
+            <p class="demo-tag">Archived design study</p>
             <h1 class="hero-title">FUEL YOUR GRIND. OWN THE OUTCOME.</h1>
-            <p class="hero-subtitle">Join a premium fitness experience designed to push your limits and deliver real results.</p>
+            <p class="hero-subtitle">A gym website concept by Albusrin Abdulnajil. Explore the layout and sample plans. Memberships are unavailable.</p>
 
             <div class="hero-buttons">
-                <a href="#pricing" class="btn btn-primary">Get Started</a>
-                <a href="#features" class="btn btn-secondary">Learn More</a>
+                <a href="#pricing" class="btn btn-primary">View plans</a>
+                <a href="#features" class="btn btn-secondary">Features</a>
             </div>
         </div>
 
-        <!-- NEW: HERO IMAGE -->
         <div class="hero-image">
             <img src="images/elite-gym.jpg" alt="Gym training" class="hero-img">
         </div>
@@ -49,34 +48,12 @@
     </div>
 </section>
 
-    <!-- TRUST / STATS SECTION -->
-    <section class="stats">
-        <div class="container stats-container">
-            <div class="stat-item">
-                <h2 class="stat-number">5,000+</h2>
-                <p class="stat-label">Active Members</p>
-            </div>
-            <div class="stat-item">
-                <h2 class="stat-number">120+</h2>
-                <p class="stat-label">Expert Trainers</p>
-            </div>
-            <div class="stat-item">
-                <h2 class="stat-number">10+</h2>
-                <p class="stat-label">Years Experience</p>
-            </div>
-            <div class="stat-item">
-                <h2 class="stat-number">98%</h2>
-                <p class="stat-label">Client Satisfaction</p>
-            </div>
-        </div>
-    </section>
-
     <!-- FEATURES / BENEFITS -->
     <section id="features" class="features">
         <div class="container features-container">
             <div class="section-header">
-                <h2 class="section-title">Why Choose Us</h2>
-                <p class="section-subtitle">Premium facilities and world-class training programs</p>
+                <h2 class="section-title">Gym features</h2>
+                <p class="section-subtitle">Equipment, coaching and space to train</p>
             </div>
 
             <div class="features-grid">
@@ -107,8 +84,8 @@
     <section id="pricing" class="pricing">
         <div class="container pricing-container">
             <div class="section-header">
-                <h2 class="section-title">Membership Plans</h2>
-                <p class="section-subtitle">Choose the plan that fits your fitness journey</p>
+                <h2 class="section-title">Sample membership plans</h2>
+                <p class="section-subtitle">Example prices for the design study</p>
             </div>
 
             <div class="pricing-grid">
@@ -120,7 +97,7 @@
                         <li>Basic Equipment</li>
                         <li>Locker Room</li>
                     </ul>
-                    <a href="#" class="btn btn-primary">Join Now</a>
+
                 </div>
 
                 <div class="pricing-card featured">
@@ -131,7 +108,7 @@
                         <li>Group Classes</li>
                         <li>Personal Trainer</li>
                     </ul>
-                    <a href="#" class="btn btn-primary">Get Started</a>
+
                 </div>
 
                 <div class="pricing-card">
@@ -142,77 +119,17 @@
                         <li>Private Coaching</li>
                         <li>VIP Access</li>
                     </ul>
-                    <a href="#" class="btn btn-primary">Join Elite</a>
+
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- TESTIMONIALS -->
-    <section id="testimonials" class="testimonials">
-        <div class="container testimonials-container">
-            <div class="section-header">
-                <h2 class="section-title">What Our Members Say</h2>
-            </div>
+    </main>
 
-            <div class="testimonials-grid">
-                <div class="testimonial-card">
-                    <p class="testimonial-text">“This gym completely changed my lifestyle. The trainers are amazing!”</p>
-                    <h4 class="testimonial-name">John D.</h4>
-                </div>
-
-                <div class="testimonial-card">
-                    <p class="testimonial-text">“Best fitness experience I've ever had. Highly recommended.”</p>
-                    <h4 class="testimonial-name">Sarah L.</h4>
-                </div>
-
-                <div class="testimonial-card">
-                    <p class="testimonial-text">“Premium feel, great results. Worth every penny.”</p>
-                    <h4 class="testimonial-name">Mike R.</h4>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- FINAL CTA -->
-    <section class="final-cta">
-        <div class="container final-cta-container">
-            <h2 class="cta-title">Ready to Transform Your Body?</h2>
-            <p class="cta-subtitle">Join now and start your fitness journey today.</p>
-            <a href="#pricing" class="btn btn-primary">Join Now</a>
-        </div>
-    </section>
-
-    <!-- CONTACT FORM -->
-    <section id="contact" class="contact">
-        <div class="container contact-container">
-            <div class="section-header">
-                <h2 class="section-title">Get In Touch</h2>
-                <p class="section-subtitle">Have questions? Contact us today.</p>
-            </div>
-
-            <form class="contact-form">
-                <div class="form-group">
-                    <input type="text" name="name" placeholder="Your Name" required>
-                </div>
-
-                <div class="form-group">
-                    <input type="email" name="email" placeholder="Your Email" required>
-                </div>
-
-                <div class="form-group">
-                    <textarea name="message" placeholder="Your Message" required></textarea>
-                </div>
-
-                <button type="submit" class="btn btn-primary">Send Message</button>
-            </form>
-        </div>
-    </section>
-
-    <!-- FOOTER -->
     <footer class="footer">
         <div class="container footer-container">
-            <p class="footer-text">© 2026 EliteGym. All rights reserved.</p>
+            <p class="footer-text">Iron Pulse · Design study by <a class="work-link" href="https://albusrin-portfolio-site.vercel.app/websites/">Albusrin Abdulnajil</a></p>
         </div>
     </footer>
 
